@@ -1,10 +1,10 @@
 # Login
 
-Select "Login with RPI"; you will be taken to the Central Authentication Service page.  Enter your RPI credentials.
+Select "Login with RPI"; you will be taken to the Central Authentication Service page.  Enter your RPI credentials if you are a RPI student. Other users with non RPI account should login using Custom Login.
 
 # Dashboard
 
-Here you will find all ongoing and upcoming lectures.  Lecture information varies depending on your role in the class.
+Here you will find all ongoing and upcoming lectures as well as synchronous and asynchronous lectures.  Lecture information varies depending on your role in the class. Clicking on the bold lecture type label will expand the that lecture type to fill the entire screen. Re-click the same bold label will un-expand to get back the original dashboard. 
 
 ## Student
 
@@ -16,7 +16,7 @@ Instructors and TAs can create new lectures for sections, delete course, edit co
 
 # Calendar
 
-Displays current and upcoming lectures in one-week periods.  
+Displays current and upcoming lectures in a week-time format. Lectures can be clicked on the calendar to take users to the lecture page. Can click arrows on the upper right to traverse to different weeks.  
 
 # Courses
 
@@ -37,4 +37,4 @@ If you view statistics, you will be able to select the course, section, and lect
 
 # Profile
 
-You can change your name, view the email used to log into Venue, change the website theme to dark mode, and log out.  Instructors are able to teach a new course using the appropriate button, which takes them to a page to enter the name of the course, the prefix/dept, and the suffix/number.  After creating a course, they are able to see it under the Courses tab in the dropdown menu.
+You can change your name, view the email used to log into Venue, change the website theme to dark mode, and log out.  Users are able to teach a new course using the appropriate button, which takes them to a page to enter the name of the course, the prefix/dept, and the suffix/number.  After creating a course, they are able to see it under the Courses tab in the dropdown menu.
