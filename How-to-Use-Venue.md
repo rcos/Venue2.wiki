@@ -12,7 +12,7 @@ You are able to join meeting and scan a QR code during the live event.  If you a
 
 ## Instructor/TA
 
-Insert here
+Instructors and TAs can create new lectures for sections, delete course, edit course (make a new section, make section publicly joinable, and edit course details) within a course, and view course and section statistics.
 
 # Calendar
 
