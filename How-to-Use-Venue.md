@@ -20,6 +20,21 @@ Displays current and upcoming lectures in one-week periods.
 
 # Courses
 
+Select from the dropdown which of your courses you would like to view.
+
 ## Student
 
+Lists all current lectures and your attendance for that day.
+
 ## Instructor/TA
+
+Lists all current sections and lectures with overall attendance for each.  Buttons allow for you to
+* Copy link to join class
+* Create new lecture for class
+* View attendance statistics
+* Delete the course from Venue 
+If you view statistics, you will be able to select the course, section, and lecture and view its attendance graph.  There are toggle filters for polls, cumulative for all lectures, and "half" for specific types of lectures.  
+
+# Profile
+
+You can change your name, view the email used to log into Venue, change the website theme to dark mode, and log out.  Instructors are able to teach a new course using the appropriate button, which takes them to a page to enter the name of the course, the prefix/dept, and the suffix/number.  After creating a course, they are able to see it under the Courses tab in the dropdown menu.
